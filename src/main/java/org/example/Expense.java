@@ -10,7 +10,6 @@ import java.time.LocalDate;
 public class Expense {
     @Id
     private int id;
-
     private double amount;
 
     private String category ;
