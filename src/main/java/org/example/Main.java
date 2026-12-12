@@ -23,14 +23,19 @@ public class Main {
 
         Expense expense1 = new Expense();
 
-        expense1.setTitle("facewash");
-        expense1.setAmount(190);
-        expense1.setCategory("skincare");
-        expense1.setExpense_date(LocalDate.now());
+//        expense1.setTitle("facewash");
+//        expense1.setAmount(190);
+//        expense1.setCategory("skincare");
+//        expense1.setExpense_date(LocalDate.now());
+
+
+        Expense expense=session.get(Expense.class,0L);
+        System.out.println(expense);
+//        session.remove(expense);
 
         Transaction tx = session.beginTransaction();
 
-        session.persist(expense1);
+
 
         tx.commit();
 

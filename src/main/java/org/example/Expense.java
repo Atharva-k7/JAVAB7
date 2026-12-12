@@ -64,4 +64,8 @@ public class Expense {
     public void setTitle(String title) {
         this.title = title;
     }
+    @Override
+    public String toString(){
+        return (amount+"= amount "+ " category = "+category+" date ="+ expense_date +" id ="+id +" title ="+ title);
+    }
 }
