@@ -9,8 +9,8 @@ import java.time.LocalDate;
 
 public class Main {
 
-    Configuration sf = new Configuration();
 
+    Configuration cfg = new Configuration();
     public static void main(String[] args) {
 
         SessionFactory sf =
@@ -21,16 +21,16 @@ public class Main {
 
         Session session = sf.openSession();
 
-        Expense expense = new Expense();
+        Expense expense1 = new Expense();
 
-        expense.setTitle("Biryani");
-        expense.setAmount(250);
-        expense.setCategory("Food");
-        expense.setExpense_date(LocalDate.now());
+        expense1.setTitle("facewash");
+        expense1.setAmount(190);
+        expense1.setCategory("skincare");
+        expense1.setExpense_date(LocalDate.now());
 
         Transaction tx = session.beginTransaction();
 
-        session.persist(expense);
+        session.persist(expense1);
 
         tx.commit();
 

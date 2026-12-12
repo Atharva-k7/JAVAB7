@@ -1,7 +1,10 @@
 package org.example;
 
 import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import org.hibernate.annotations.Generated;
 
 import java.time.LocalDate;
 
@@ -9,6 +12,7 @@ import java.time.LocalDate;
 
 public class Expense {
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
     private double amount;
 

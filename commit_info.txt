@@ -1,1 +1,3 @@
 101 = added hibernate connected
+102=nothing
+103=fixed id added GeneratedVlaue =Identity
