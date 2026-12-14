@@ -20,7 +20,6 @@ public class main3_1 {
         users u=session.get(users.class,1l);
         e.setUser(u);
 
-
 //
 //        Expense e=new Expense();
 //        e.setAmount(700);

@@ -2,3 +2,4 @@
 102=nothing
 103=fixed user_id added GeneratedVlaue =Identity
 104 = crud operation executed
+105=performed HqueryL and joins
