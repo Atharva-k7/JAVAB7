@@ -1,9 +1,6 @@
 package org.example;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 import org.hibernate.annotations.Generated;
 
 import java.time.LocalDate;
@@ -14,6 +11,10 @@ public class Expense {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
+
+    @ManyToOne
+    @JoinColumn(name = "user_id")
+    private users user;
     private double amount;
 
     private String category ;
@@ -66,6 +67,14 @@ public class Expense {
     }
     @Override
     public String toString(){
-        return (amount+"= amount "+ " category = "+category+" date ="+ expense_date +" id ="+id +" title ="+ title);
+        return ("amount ="+amount+ "\ncategory = "+category+"\ndate ="+ expense_date +"\nid ="+id +"\ntitle ="+ title +"\n\n");
+    }
+
+    public users getUser() {
+        return user;
+    }
+
+    public void setUser(users user) {
+        this.user = user;
     }
 }
